@@ -146,3 +146,4 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 Synchrony Skills Academy | The Knowledge House | May 4–7, 2026
 
 *All AI-generated content in this project is clearly labeled in compliance with hackathon AI ethics requirements.*
+# hackathon_everythingdough
