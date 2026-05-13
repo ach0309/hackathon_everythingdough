@@ -1,1 +1,5 @@
-node_modules .env dist .DS.Store google-credentials.json
+node_modules/
+.env
+dist
+.DS.Store
+google-credentials.json
